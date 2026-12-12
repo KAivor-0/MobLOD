@@ -1,0 +1,44 @@
+name: Bug report
+description: Something broke, crashed or looks wrong with MobLOD
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What went wrong, and what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can I make it happen?
+      description: The steps that lead to the problem, if you know them.
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Minecraft, Fabric Loader and MobLOD versions
+      placeholder: "Minecraft 1.21.1, Fabric Loader 0.16.x, MobLOD 0.1.0-beta"
+    validations:
+      required: true
+  - type: textarea
+    id: mods
+    attributes:
+      label: Mod list
+      description: Every mod you have installed (a screenshot of your mods folder is fine).
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log or crash report
+      description: Paste a link to your `latest.log` or crash report (upload it to https://mclo.gs and paste the link), or drag the file in here.
+  - type: dropdown
+    id: without
+    attributes:
+      label: Does it still happen without MobLOD?
+      options:
+        - I haven't checked
+        - "No, it only happens with MobLOD"
+        - "Yes, it happens without MobLOD too"

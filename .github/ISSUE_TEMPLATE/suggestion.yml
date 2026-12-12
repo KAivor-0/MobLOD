@@ -1,0 +1,11 @@
+name: Suggestion
+description: An idea to make MobLOD better
+labels: [suggestion]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What would you like MobLOD to do, and where would it help?
+    validations:
+      required: true
